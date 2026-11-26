@@ -8,7 +8,7 @@ body {
 }
 
 p {
-    margin: 0px;
+    margin: 0px 0px 14px 0px;
 }
 
 nav {
@@ -53,4 +53,27 @@ nav {
 
 h2 {
     margin: 30px 0px 0px 0px;
+}
+
+.email-reveal {
+    display: inline-grid;
+    cursor: help;
+}
+
+.email-reveal > span {
+    grid-area: 1 / 1;
+}
+
+.email-address {
+    visibility: hidden;
+}
+
+.email-reveal:hover .email-address,
+.email-reveal:focus .email-address {
+    visibility: visible;
+}
+
+.email-reveal:hover .email-prompt,
+.email-reveal:focus .email-prompt {
+    visibility: hidden;
 }
