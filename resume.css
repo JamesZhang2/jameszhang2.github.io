@@ -14,12 +14,24 @@
     white-space: nowrap;
 }
 
+.card p {
+    margin: 0px 0px 5px 0px;
+}
+
 .card ul {
     margin: 0px;
 }
 
 .card {
-    margin-top: 16px;
+    margin-top: 18px;
+}
+
+#selected-coursework-header {
+    margin: 10px 0px 10px 0px;
+}
+
+#selected-coursework-list {
+    margin-top: 10px;
 }
 
 .projects-link {

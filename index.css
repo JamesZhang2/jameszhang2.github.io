@@ -7,10 +7,9 @@
 
 .email-reveal {
     display: inline-grid;
-    cursor: help;
 }
 
-.email-reveal > span {
+.email-reveal>span {
     grid-area: 1 / 1;
 }
 
