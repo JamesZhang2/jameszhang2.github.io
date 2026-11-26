@@ -1,0 +1,13 @@
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.card ul {
+    margin: 0px;
+}
+
+.card {
+    margin-top: 16px;
+}

@@ -1,0 +1,29 @@
+.photo {
+    float: right;
+    top: 0px;
+    right: 0px;
+    padding: 20px;
+}
+
+.email-reveal {
+    display: inline-grid;
+    cursor: help;
+}
+
+.email-reveal > span {
+    grid-area: 1 / 1;
+}
+
+.email-address {
+    visibility: hidden;
+}
+
+.email-reveal:hover .email-address,
+.email-reveal:focus .email-address {
+    visibility: visible;
+}
+
+.email-reveal:hover .email-prompt,
+.email-reveal:focus .email-prompt {
+    visibility: hidden;
+}
