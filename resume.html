@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="resume.css">
-    <title>Resume</title>
+    <title>Resume | Ruogu (James) Zhang</title>
 </head>
 
 <body>
@@ -20,130 +20,125 @@
         <h2>Education</h2>
         <div class="card">
             <div class="card-header">
-                <p><b>Cornell University, College of Arts & Sciences</b>, Ithaca, NY</p>
-                <p>Expected May 2025</p>
+                <p><b>Cornell University, College of Arts &amp; Sciences</b>, Ithaca, NY</p>
+                <p>Aug 2021 — May 2025</p>
             </div>
-            <p>Bachelor of Arts, Computer Science & Mathematics, GPA: 4.15/4.30</p>
+            <p>Bachelor of Arts, Computer Science (Summa Cum Laude) &amp; Mathematics (Magna Cum Laude), GPA: 4.16/4.30</p>
         </div>
     </div>
     <div class="section">
-        <h2>Relevant Coursework</h2>
+        <h3>Selected Coursework</h3>
         <ul>
-            <li>Graduate-level CS Courses:
-                <ul>
-                    <li>Theory of Computing (CS 6810)</li>
-                    <li>Analysis of Algorithms (CS 6820)</li>
-                    <li>Algorithmic Game Theory (CS 6840)</li>
-                    <li>The Structure of Information Networks (CS 6850)</li>
-                </ul>
-            </li>
-            <li>Undergraduate CS Courses:
-                <ul>
-                    <li>Object-Oriented Design and Data Structures - Honors (CS 2112)</li>
-                    <li>Discrete Structures (CS 2800)</li>
-                    <li>Data Structures and Functional Programming (CS 3110)</li>
-                    <li>Computer System Organization and Programming (CS 3410) </li>
-                    <li>Introduction to Compilers (CS 4120, CS 4121)</li>
-                    <li>Operating Systems (CS 4410)</li>
-                    <li>Introduction to Machine Learning (CS 4780)</li>
-                    <li>Introduction to Reinforcement Learning (CS 4789)</li>
-                    <li>Introduction to Analysis of Algorithms (CS 4820)</li>
-                    <li>Introduction to Cryptography (CS 4830)</li>
-                    <li>Mathematical Foundations for the Information Age (CS 4850)</li>
-                </ul>
-            </li>
-            <li>Graduate-level Math Courses:
-                <ul>
-                    <li>Abstract Algebra (MATH 6310)</li>
-                    <li>Algebraic Topology (MATH 6510)</li>
-                </ul>
-            </li>
-            <li>Undergraduate Math Courses:
-                <ul>
-                    <li>Theoretical Linear Algebra and Calculus (MATH 2230, MATH 2240)</li>
-                    <li>Honors Introduction to Analysis (MATH 4140)</li>
-                    <li>Complex Analysis (MATH 4180)</li>
-                    <li>Honors Linear Algebra (MATH 4330)</li>
-                    <li>Honors Introduction to Algebra (MATH 4340)</li>
-                    <li>Introduction to Topology (MATH 4530)</li>
-                </ul>
-            </li>
+            <li><b>Computer Science:</b> Analysis of Algorithms, Theory of Computing, Algorithmic Game Theory, Networks, Information Theory, Cryptography, Compilers, Operating Systems, Reinforcement Learning</li>
+            <li><b>Math:</b> Real &amp; Complex Analysis, Abstract Algebra, Linear Algebra, Point-Set &amp; Algebraic Topology, Lattices</li>
         </ul>
     </div>
 
     <div class="section">
-        <h2>Experience</h2>
+        <h2>Publications</h2>
+        <div class="card">
+            <p>Shaleen Baral, Robert Kleinberg, Sylvan Martin, Henry Rogers, Tegan Wilson, <b>Ruogu Zhang</b></p>
+            <p><b>Universal Connection Schedules for Reconfigurable Networking</b></p>
+            <p>In <i>Proceedings of the 2026 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA)</i>, pages 4996–5026. <a href="https://doi.org/10.1137/1.9781611978971.181">DOI</a></p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Research Experience</h2>
         <div class="cards">
             <div class="card">
                 <div class="card-header">
-                    <p><b>Software Engineer Intern at Millennium</b>, Java</p>
+                    <p><b>Oblivious Reconfigurable Networks</b> with Prof. Robert Kleinberg</p>
+                    <p>Aug 2023 — Jan 2026</p>
+                </div>
+                <ul>
+                    <li>Designed universal networks that achieve multiple Pareto-optimal points on the throughput-latency tradeoff curve</li>
+                    <li>Generalized Valiant Load Balancing to allow for leakage; used Fourier-analytic techniques to provide a test for universality</li>
+                    <li>Used Hoeffding's inequality to prove that a random shift connection schedule is universal up to a log factor; derandomized the schedule; designed a convolution schedule with improved latency. Results published at SODA 2026.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <p><b>Hierarchies of No-regret Algorithms</b> with Prof. Éva Tardos</p>
+                    <p>Aug 2024 — Apr 2025</p>
+                </div>
+                <ul>
+                    <li>Programmed simulations that pair random, no-regret, and no-swap-regret algorithms in various games</li>
+                    <li>Found that algorithms with stronger regret bounds do not necessarily achieve higher utility</li>
+                    <li>Observed that in Battle of the Sexes, players converge to the Nash equilibrium favored by the player with the faster effective learning rate</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <p><b>Opinion Dynamics with Time-Varying Edge Weights</b> with Prof. Jon Kleinberg</p>
+                    <p>Aug 2024 — Dec 2024</p>
+                </div>
+                <ul>
+                    <li>Studied a variant of the Friedkin-Johnsen model where the weight between two nodes decreases if their expressed opinions are too far apart</li>
+                    <li>Observed two regimes that our model can converge to when initialized with Bernoulli internal opinions on an Erdős-Rényi random graph, and proved a convergence result in one of the regimes using the Chernoff Bound</li>
+                    <li>Ran our model on empirical networks and measured the disagreement and polarization given different model parameters</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <p><b>Bruhat Interval Polytopes</b> with Prof. Mario Sanchez</p>
+                    <p>Jun 2023 — May 2024</p>
+                </div>
+                <ul>
+                    <li>Studied volumes of lattice path matroid polytopes, maximal chains in the Bruhat order, and standard Young tableaux</li>
+                    <li>Investigated decompositions of Almost Toric Schubert Bruhat interval polytopes; programmed in SageMath to generate examples; proved the complete decomposition of one of two cases, and conjectured the decomposition of the other case</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Work Experience</h2>
+        <div class="cards">
+            <div class="card">
+                <div class="card-header">
+                    <p><b>Software Engineer at Qumulo</b></p>
+                    <p>Jul 2025 — Present</p>
+                </div>
+                <ul>
+                    <li>Leading a design to support the S3 protocol on sparsely replicated clusters made coherent via a logical log</li>
+                    <li>Developed an Object Metadata Cache providing information about write-ahead log objects for faster recovery</li>
+                    <li>Performed Mean Time to Data Loss calculations with a Poisson model and ran Monte Carlo simulations</li>
+                    <li>Developed a tool to dump the existing disk object table and scan disk object table pages to help investigate disk corruption</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <p><b>Software Engineer Intern at Millennium Management</b></p>
                     <p>Jun 2024 — Aug 2024</p>
                 </div>
                 <ul>
-                    <li>Developed a Maven plugin and a Jenkins pipeline that takes XML and CSV configuration files as input and auto-generates JPA entities, SQL scripts, JSON files, and Avro schemas for various components in a securities reference data system</li>
-                    <li>Skills: Java, SQL, Spring Boot, Maven, FreeMarker, Kafka, JUnit, GitHub, Jenkins, Artifactory, Octopus Deploy, Jira</li>
+                    <li>Developed a Maven plugin and a Jenkins pipeline that take XML and CSV configuration files as input and auto-generate JPA entities, SQL scripts, JSON files, and Avro schemas for various components in a securities reference data system</li>
                 </ul>
             </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Other Experience</h2>
+        <div class="cards">
             <div class="card">
                 <div class="card-header">
-                    <p><b>Theoretical CS Research</b>, Oblivious Reconfigurable Networks</p>
-                    <p>Aug 2023 — May 2024</p>
+                    <p><b>Teaching Assistant</b></p>
+                    <p>Aug 2022 — May 2025</p>
                 </div>
                 <ul>
-                    <li>Used combinatorics, Fourier Transforms, and Linear Programming to study the connectivity and bounded-hop connectivity of various connection schedules; programmed functions in Jupyter Notebook to compute these properties</li>
-                    <li>Discovered the Lazy Two-Hop Routing Scheme, proved its optimality, and proved a latency lower-bound where it applies</li>
-                </ul>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <p><b>Cornell Math Summer Research (SPUR)</b>, Coxeter Combinatorics</p>
-                    <p>Jun 2023 — Jul 2023</p>
-                </div>
-                <ul>
-                    <li>Investigated volumes of lattice path matroid polytopes, maximal chains in the Bruhat order, and standard Young tableaux</li>
-                    <li>Studied the volumes and decompositions of Bruhat interval polytopes, programmed in SageMath to generate examples</li>
-                </ul>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <p><b>Cornell Data Science</b>, Data Engineering Subteam</p>
-                    <p>Sept 2022 — Present</p>
-                </div>
-                <ul>
-                    <li>Currently working on EdgeML, a facial recognition app that trains models on edge devices using federated learning</li>
-                    <li>Implemented AWS Lambda backend for TrivAI, a React app that generates quiz problems for given topics using GPT</li>
-                    <li>Programmed agents that can play the card game Figgie and a controller linking backend and agents</li>
-                </ul>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <p><b>Cornell Directed Reading Program (DRP)</b>, Differential Topology</p>
-                    <p>Sept 2022 — Dec 2022</p>
-                </div>
-                <ul>
-                    <li>Read selected sections of <i>Differential Topology</i> by Guillemin & Pollack, discussed material weekly with a PhD student</li>
-                    <li>Topics include manifolds, diffeomorphisms, immersions, submersions, transversality, homotopy, and embeddings</li>
-                    <li>Gave a 20-minute math talk to other students and mentors in the DRP</li>
-                </ul>
-            </div>
-            <div class="card">
-                <div class="card-header">
-                    <p><b>Teaching Assistant</b>, 5 semesters</p>
-                    <p>Aug 2022 — Present</p>
-                </div>
-                <ul>
-                    <li>Discrete Structures (CS 2800), Intro to Analysis of Algorithms (CS 4820), Honors Object-Oriented Design and Data Structures (CS 2112)</li>
-                    <li>Lead discussion and Lab sessions, grade students' homework, host office hours, and answer students' questions</li>
+                    <li>Courses: Discrete Structures; Intro to Analysis of Algorithms (3 semesters); Object-Oriented Design and Data Structures; Probability, Vectors and Matrices in Computing</li>
+                    <li>Led discussion and lab sessions, graded students' homework and exams, hosted office hours, and answered students' questions</li>
                 </ul>
             </div>
             <div class="card">
                 <div class="card-header">
                     <p><b>President</b>, Cornell Undergraduate Math Club</p>
-                    <p>Aug 2021 — Present</p>
+                    <p>Aug 2021 — May 2025</p>
                 </div>
                 <ul>
-                    <li>Organize weekly club meetings, send emails to math club listserv, manage club finances</li>
-                    <li>Host Integration Bee competition, invite professors and undergraduates to give math talks, make posters</li>
+                    <li>Hosted Integration Bee competition, invited professors and students to give math talks, organized weekly club meetings</li>
                 </ul>
             </div>
         </div>
@@ -151,20 +146,17 @@
 
     <div class="section">
         <h2>Projects</h2>
-        <div class="card">See <a href="projects.html">Projects</a> page.</div>
+        <p class="projects-link">See the <a href="projects.html">Projects</a> page for more details.</p>
     </div>
 
     <div class="section">
         <h2>Honors</h2>
         <div class="card">
             <ul>
-                <li>International Collegiate Programming Contest (ICPC) 2023 Greater NY Regional: Ranked 20 out of 92 teams</li>
-                <li>William Lowell Putnam Mathematical Competition (2023): Score of 31, rank 378 out of 3857</li>
-                <li>William Lowell Putnam Mathematical Competition (2022): Score of 22, rank 403 out of 3415</li>
-                <li>William Lowell Putnam Mathematical Competition (2021): Score of 14, rank 536 out of 2975</li>
-                <li>Shing-Tung Yau Science Awards in Mathematics: China Southern Region Second Prize (twice)</li>
-                <li>International Mathematical Modeling Challenge (IMMC): Regional First Prize; International Second Prize</li>
-                <li>Dean's List (5 semesters)</li>
+                <li>William Lowell Putnam Mathematical Competition: Ranked Top 500 (three times)</li>
+                <li>International Collegiate Programming Contest (ICPC) Greater NY Regional: Ranked 20 out of 92 teams</li>
+                <li>Member of the Cornell Phi Beta Kappa Honor Society (joined Mar 2024)</li>
+                <li>Dean's List (7 semesters)</li>
             </ul>
         </div>
     </div>
@@ -172,9 +164,8 @@
     <div class="section">
         <h2>Technical Skills</h2>
         <ul>
-            <li><b>Programming Languages:</b> Java, Python, OCaml, C, C++, SQL, HTML, CSS, JavaScript, Groovy, Shell Script</li>
-            <li><b>Frameworks & Libraries:</b> Spring Boot, Apache Maven, Kafka, JUnit, Apache FreeMarker, Java CUP, AWS, SageMath, Flask, React</li>
-            <li><b>Tools:</b> Git/GitHub, IntelliJ IDEA, VS Code, Jenkins, Artifactory, Octopus Deploy, Jupyter Notebook, Postman, LaTeX, Vim</li>
+            <li><b>Programming Languages:</b> Java, Python, OCaml, C, C++, SQL, HTML, CSS, JavaScript, TypeScript</li>
+            <li><b>Tools:</b> Git/GitHub, LaTeX, Jupyter Notebook, SageMath, Vim, Cursor AI, Claude Code</li>
         </ul>
     </div>
 
